@@ -6,16 +6,35 @@ body {
     height: 100vh;
     margin: 0;
     padding: 0;
-    background-image: url("Images/galaxy.png");
+    background-image: url("Images/doctor_background.png");
     background-repeat: no-repeat;
     background-size: cover;
 }
 
+.container {
+    width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
 h1 {
-    color: red;
+    color: lightgreen;
     text-align: center;
     font-size: 100px;
     font-family: Arial;
+    margin: 70px;
+    margin-left: 37%;
+    margin-right: 30%;
+    text-shadow: white 5px 2px 4px;
+}
+
+p {
+    color: white;
+    font-size: 30px;
+    text-align: center;
+    font-family: Arial;
+    margin-left: 30%;
+    margin-right: 20%;
 }
 
 nav {
